@@ -1,26 +1,26 @@
 [gd_scene format=4 uid="uid://dic48gv5fbj3b"]
 
-[ext_resource type="Script" uid="uid://bwf48bka7vtv6" path="res://scripts/animações/firekeeper_intro.gd" id="1_aumb4"]
-[ext_resource type="Texture2D" uid="uid://v3r2qydmoih8" path="res://assets/world/mainlevbuild.png" id="2_xnsqo"]
-[ext_resource type="Texture2D" uid="uid://crwlh4g6c3lsq" path="res://assets/world/decorative.png" id="3_wbi38"]
-[ext_resource type="Texture2D" uid="uid://2yu6qthhwxqq" path="res://assets/world/items-Recovered.png" id="4_vher3"]
-[ext_resource type="Texture2D" uid="uid://b1wvsoi73h1wt" path="res://assets/world/EfigieHumana.png" id="5_4jkrn"]
-[ext_resource type="Texture2D" uid="uid://1bls287ts2y0" path="res://assets/world/animated-tiles.png" id="6_38bed"]
-[ext_resource type="Texture2D" uid="uid://dauikeo4jrxx5" path="res://assets/world/TemplateMapaUm.png" id="7_rfw7x"]
-[ext_resource type="Texture2D" uid="uid://sh8isxje8r2v" path="res://assets/world/tiles.png" id="8_faor5"]
-[ext_resource type="Texture2D" uid="uid://q2cjrv4a5yr0" path="res://assets/world/Bonfire_07-Sheet.png" id="9_ym8lm"]
-[ext_resource type="Texture2D" uid="uid://dhwhe2vbbk8jf" path="res://assets/world/Furniture.png" id="10_fr5kd"]
-[ext_resource type="Texture2D" uid="uid://dvn2wqiuoxjrx" path="res://assets/world/Dungeon_Props.png" id="11_3ujpk"]
-[ext_resource type="Texture2D" uid="uid://bbj83tcsss14s" path="res://assets/world/Pan.png" id="12_h13dj"]
-[ext_resource type="Texture2D" uid="uid://chc4y1lhpo7ob" path="res://assets/world/Tools.png" id="13_cktwh"]
-[ext_resource type="Texture2D" uid="uid://d0dped4wv2xiq" path="res://assets/world/Meat.png" id="14_2kd2m"]
-[ext_resource type="PackedScene" uid="uid://pupmbn2fmc7k" path="res://scenes/personagens/escolhido.tscn" id="15_hgd43"]
-[ext_resource type="PackedScene" uid="uid://c5sihykxqh5xb" path="res://scenes/menu/caixa-dialogo.tscn" id="16_trbd6"]
-[ext_resource type="PackedScene" uid="uid://cckmocpmkwsuy" path="res://scenes/menu/rolagem-dado.tscn" id="17_o13tu"]
+[ext_resource type="Script" uid="uid://bwf48bka7vtv6" path="res://scripts/animations/firekeeper_intro.gd" id="1_rolxk"]
+[ext_resource type="Texture2D" uid="uid://v3r2qydmoih8" path="res://assets/world/mainlevbuild.png" id="2_oxdqd"]
+[ext_resource type="Texture2D" uid="uid://crwlh4g6c3lsq" path="res://assets/world/decorative.png" id="3_ip40m"]
+[ext_resource type="Texture2D" uid="uid://2yu6qthhwxqq" path="res://assets/world/items-Recovered.png" id="4_7128s"]
+[ext_resource type="Texture2D" uid="uid://b1wvsoi73h1wt" path="res://assets/world/EfigieHumana.png" id="5_0i42x"]
+[ext_resource type="Texture2D" uid="uid://1bls287ts2y0" path="res://assets/world/animated-tiles.png" id="6_iuqs4"]
+[ext_resource type="Texture2D" uid="uid://dauikeo4jrxx5" path="res://assets/world/TemplateMapaUm.png" id="7_oiqv3"]
+[ext_resource type="Texture2D" uid="uid://sh8isxje8r2v" path="res://assets/world/tiles.png" id="8_w82qw"]
+[ext_resource type="Texture2D" uid="uid://q2cjrv4a5yr0" path="res://assets/world/Bonfire_07-Sheet.png" id="9_a37ab"]
+[ext_resource type="Texture2D" uid="uid://dhwhe2vbbk8jf" path="res://assets/world/Furniture.png" id="10_axi2q"]
+[ext_resource type="Texture2D" uid="uid://dvn2wqiuoxjrx" path="res://assets/world/Dungeon_Props.png" id="11_8iit5"]
+[ext_resource type="Texture2D" uid="uid://bbj83tcsss14s" path="res://assets/world/Pan.png" id="12_cik0e"]
+[ext_resource type="Texture2D" uid="uid://chc4y1lhpo7ob" path="res://assets/world/Tools.png" id="13_ayjwg"]
+[ext_resource type="Texture2D" uid="uid://d0dped4wv2xiq" path="res://assets/world/Meat.png" id="14_nux8g"]
+[ext_resource type="PackedScene" uid="uid://pupmbn2fmc7k" path="res://scenes/combatentes/players/escolhido.tscn" id="15_gkph2"]
+[ext_resource type="PackedScene" uid="uid://c5sihykxqh5xb" path="res://scenes/menu/caixa-dialogo.tscn" id="16_p731k"]
+[ext_resource type="PackedScene" uid="uid://cckmocpmkwsuy" path="res://scenes/menu/rolagem-dado.tscn" id="17_0i0rb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uaggq"]
 resource_name = "Bastilha"
-texture = ExtResource("2_xnsqo")
+texture = ExtResource("2_oxdqd")
 40:0/0 = 0
 41:0/0 = 0
 42:0/0 = 0
@@ -1048,7 +1048,7 @@ texture = ExtResource("2_xnsqo")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qd675"]
 resource_name = "Decoração"
-texture = ExtResource("3_wbi38")
+texture = ExtResource("3_ip40m")
 0:1/0 = 0
 1:1/0 = 0
 2:1/0 = 0
@@ -1175,7 +1175,7 @@ texture = ExtResource("3_wbi38")
 2:15/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0x6tm"]
-texture = ExtResource("4_vher3")
+texture = ExtResource("4_7128s")
 0:0/0 = 0
 2:0/0 = 0
 3:0/0 = 0
@@ -1727,11 +1727,11 @@ texture = ExtResource("4_vher3")
 9:51/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_efs1e"]
-texture = ExtResource("5_4jkrn")
+texture = ExtResource("5_0i42x")
 0:0/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hqgmy"]
-texture = ExtResource("6_38bed")
+texture = ExtResource("6_iuqs4")
 0:0/0 = 0
 1:0/0 = 0
 0:1/0 = 0
@@ -1973,7 +1973,7 @@ texture = ExtResource("6_38bed")
 21:23/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7iboo"]
-texture = ExtResource("7_rfw7x")
+texture = ExtResource("7_oiqv3")
 0:0/0 = 0
 1:0/0 = 0
 4:0/0 = 0
@@ -2025,7 +2025,7 @@ texture = ExtResource("7_rfw7x")
 2:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i7oxs"]
-texture = ExtResource("8_faor5")
+texture = ExtResource("8_w82qw")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -2530,7 +2530,7 @@ texture = ExtResource("8_faor5")
 7:51/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2ewli"]
-texture = ExtResource("9_ym8lm")
+texture = ExtResource("9_a37ab")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -2549,7 +2549,7 @@ texture = ExtResource("9_ym8lm")
 7:1/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tdk21"]
-texture = ExtResource("10_fr5kd")
+texture = ExtResource("10_axi2q")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -2961,7 +2961,7 @@ texture = ExtResource("10_fr5kd")
 9:45/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g4nx8"]
-texture = ExtResource("11_3ujpk")
+texture = ExtResource("11_8iit5")
 1:0/0 = 0
 3:0/0 = 0
 4:0/0 = 0
@@ -3006,7 +3006,7 @@ texture = ExtResource("11_3ujpk")
 6:5/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2ca7b"]
-texture = ExtResource("12_h13dj")
+texture = ExtResource("12_cik0e")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -3107,7 +3107,7 @@ texture = ExtResource("12_h13dj")
 4:10/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cl456"]
-texture = ExtResource("13_cktwh")
+texture = ExtResource("13_ayjwg")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -3278,7 +3278,7 @@ texture = ExtResource("13_cktwh")
 9:16/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qvj3n"]
-texture = ExtResource("14_2kd2m")
+texture = ExtResource("14_nux8g")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -3344,7 +3344,7 @@ sources/13 = SubResource("TileSetAtlasSource_7iboo")
 
 [node name="Bastilhateste" type="Node2D" unique_id=2124024045]
 modulate = Color(2.154521, 2.154521, 2.154521, 1)
-script = ExtResource("1_aumb4")
+script = ExtResource("1_rolxk")
 metadata/_edit_horizontal_guides_ = [-34.0]
 metadata/_edit_lock_ = true
 
@@ -3380,7 +3380,7 @@ tile_map_data = PackedByteArray("AAALABIACQACAAMAAAAMABIABAAEAAAAAAAMABMABAAEAAE
 tile_set = SubResource("TileSet_ngb7v")
 metadata/_edit_lock_ = true
 
-[node name="Escolhido" parent="." unique_id=188751351 instance=ExtResource("15_hgd43")]
+[node name="Escolhido" parent="." unique_id=188751351 instance=ExtResource("15_gkph2")]
 modulate = Color(0.3764706, 0.3764706, 0.3764706, 1)
 position = Vector2(34, 3)
 metadata/_edit_lock_ = true
@@ -3394,10 +3394,10 @@ limit_bottom = 1640
 editor_draw_limits = true
 metadata/_edit_lock_ = true
 
-[node name="CaixaDialogo" parent="." unique_id=1996844437 instance=ExtResource("16_trbd6")]
+[node name="CaixaDialogo" parent="." unique_id=1996844437 instance=ExtResource("16_p731k")]
 visible = false
 iniciar_intro_automaticamente = false
 fechar_para_selecao = false
 
-[node name="CharacterBody2D" parent="." unique_id=2129393194 groups=["dado-d6"] instance=ExtResource("17_o13tu")]
+[node name="CharacterBody2D" parent="." unique_id=2129393194 groups=["dado-d6"] instance=ExtResource("17_0i0rb")]
 position = Vector2(-8, -30)

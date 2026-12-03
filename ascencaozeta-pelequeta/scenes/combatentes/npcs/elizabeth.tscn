@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dqlkhnmctas0"]
 
-[ext_resource type="Script" uid="uid://c17xinqxef6yo" path="res://scripts/npc's/npc_controller.gd" id="1_qmlk1"]
+[ext_resource type="Script" uid="uid://c17xinqxef6yo" path="res://scripts/combatentes/npcs/npc_controller.gd" id="1_qmlk1"]
 [ext_resource type="Texture2D" uid="uid://c0f1253yg8fep" path="res://assets/Npc/Elizabeth/FireKeeper_Template_ Mao-Sheet.png" id="2_f32v4"]
 [ext_resource type="Texture2D" uid="uid://cwl6wl4ks11dx" path="res://assets/Player/Base/Shadow.png" id="2_qmlk1"]
 

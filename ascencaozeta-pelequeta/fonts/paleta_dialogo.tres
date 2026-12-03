@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="PaletaDialogo" format=3 uid="uid://mo1727c788of"]
 
-[ext_resource type="Script" uid="uid://cmjas8o0iqxle" path="res://scripts/data/paleta_dialogo.gd" id="1_rmesq"]
+[ext_resource type="Script" uid="uid://cmjas8o0iqxle" path="res://scripts/battle/data/paleta_dialogo.gd" id="1_rmesq"]
 
 [resource]
 script = ExtResource("1_rmesq")

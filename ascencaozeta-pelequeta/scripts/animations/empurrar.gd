@@ -277,7 +277,7 @@ func iniciar_empurrao():
 
 	# Vai para a Cabana Elizabeth.
 	var erro = get_tree().change_scene_to_file(
-		"res://scenes/mapas/cabana-elizabeth.tscn"
+		"res://scenes/world/mapas/cabana-elizabeth.tscn"
 	)
 
 	if erro != OK:

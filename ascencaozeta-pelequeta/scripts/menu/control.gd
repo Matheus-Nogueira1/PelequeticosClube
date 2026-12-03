@@ -199,7 +199,7 @@ func select_character() -> void:
 		return
 
 	get_tree().change_scene_to_file(
-		"res://scenes/mapas/world.tscn"
+		"res://scenes/world/mapas/world.tscn"
 	)
 
 # Aplica a cor do personagem ao nome. Sem paleta, mantém a cor atual.

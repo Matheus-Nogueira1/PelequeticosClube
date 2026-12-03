@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cu0xgbk72m5ob"]
 
 [ext_resource type="Theme" uid="uid://bje8hbpvfk2ru" path="res://themes/oblivio_theme.tres" id="1_1m5vr"]
-[ext_resource type="Script" uid="uid://lsj60cuw40sx" path="res://scripts/battle/resultado_combate.gd" id="1_il254"]
+[ext_resource type="Script" uid="uid://lsj60cuw40sx" path="res://scripts/battle/ai/resultado_combate.gd" id="1_il254"]
 [ext_resource type="FontFile" uid="uid://bekpl1ntck7o" path="res://fonts/monogram-extended.ttf" id="3_hld0v"]
 [ext_resource type="LabelSettings" uid="uid://c4uyji3i1damp" path="res://fonts/Descrição.tres" id="3_il254"]
 [ext_resource type="Script" uid="uid://hkqdbuk88uag" path="res://scripts/ui/scroll_teclado.gd" id="5_hld0v"]
-[ext_resource type="PackedScene" uid="uid://vxt0d605rabb" path="res://scenes/testes/rolagem-dado.tscn" id="6_2elm4"]
+[ext_resource type="PackedScene" uid="uid://vxt0d605rabb" path="res://scenes/battle/rolagem-dado.tscn" id="6_2elm4"]
 [ext_resource type="StyleBox" uid="uid://ba47awknelvda" path="res://themes/Oblivioflat.tres" id="6_ah0u3"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6q2kx"]

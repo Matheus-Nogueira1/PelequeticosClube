@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dwxb56v2rswkk"]
 
-[ext_resource type="Script" uid="uid://m6si84mho71r" path="res://scripts/personagens/Movimento.gd" id="1_u16e7"]
-[ext_resource type="Texture2D" uid="uid://s3g7yte4dgvr" path="res://assets/images/player/Walk_Mob_Template.png" id="2_8dm8w"]
-[ext_resource type="Texture2D" uid="uid://cwl6wl4ks11dx" path="res://assets/images/player/Shadow.png" id="3_83mxc"]
+[ext_resource type="Script" uid="uid://m6si84mho71r" path="res://scripts/combatentes/players/Movimento.gd" id="1_u16e7"]
+[ext_resource type="Texture2D" uid="uid://s3g7yte4dgvr" path="res://assets/Player/MOB/Walk_Mob_Template.png" id="2_8dm8w"]
+[ext_resource type="Texture2D" uid="uid://cwl6wl4ks11dx" path="res://assets/Player/Base/Shadow.png" id="3_83mxc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_drloa"]
 atlas = ExtResource("2_8dm8w")

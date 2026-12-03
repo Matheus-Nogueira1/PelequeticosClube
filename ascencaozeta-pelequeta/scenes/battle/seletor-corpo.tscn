@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://ci8sfp72i0jvr" path="res://scripts/battle/seletor-corpo.gd" id="1_lvect"]
 [ext_resource type="Script" uid="uid://degebnrp74wd7" path="res://scripts/battle/dados.gd" id="2_7w6bq"]
 [ext_resource type="SpriteFrames" uid="uid://cjuxjuc2sqlj6" path="res://assets/decoracao/new_sprite_frames.tres" id="3_r4lpc"]
-[ext_resource type="Script" uid="uid://clqudknqk5key" path="res://scripts/animações/click-dados-d6.gd" id="4_vhdjn"]
+[ext_resource type="Script" uid="uid://clqudknqk5key" path="res://scripts/animations/click-dados-d6.gd" id="4_vhdjn"]
 [ext_resource type="LabelSettings" uid="uid://c4uyji3i1damp" path="res://fonts/Descrição.tres" id="5_5bmik"]
 
 [node name="Control" type="Control" unique_id=1775997112]

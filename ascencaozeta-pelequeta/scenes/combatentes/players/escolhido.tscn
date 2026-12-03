@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://pupmbn2fmc7k"]
 
 [ext_resource type="Texture2D" uid="uid://tsbf2a0vcf6q" path="res://assets/Player/ESCOLHIDO/Walk_Escolhido_Template.png" id="2_0qvx1"]
-[ext_resource type="Script" uid="uid://m6si84mho71r" path="res://scripts/personagens/Movimento.gd" id="2_22mqn"]
+[ext_resource type="Script" uid="uid://m6si84mho71r" path="res://scripts/combatentes/players/Movimento.gd" id="2_22mqn"]
 [ext_resource type="Texture2D" uid="uid://cwl6wl4ks11dx" path="res://assets/Player/Base/Shadow.png" id="2_tw08g"]
 [ext_resource type="Texture2D" uid="uid://bhgm4kl5otivt" path="res://assets/Player/ESCOLHIDO/Escolhido_Template_Levantando-Sheet.png" id="4_80tg0"]
 [ext_resource type="Texture2D" uid="uid://bhu6gd8k2buma" path="res://assets/Player/ESCOLHIDO/Escolhido_Template_Atacando-Sheet.png" id="5_m5186"]

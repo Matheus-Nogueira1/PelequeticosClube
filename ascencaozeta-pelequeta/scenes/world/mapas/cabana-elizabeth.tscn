@@ -1,22 +1,22 @@
 [gd_scene format=4 uid="uid://b1mak0l3ariyh"]
 
-[ext_resource type="Script" uid="uid://dqto5x8723p20" path="res://scripts/mapas/mapa_controller.gd" id="1_13qt3"]
-[ext_resource type="Texture2D" uid="uid://dhwhe2vbbk8jf" path="res://assets/world/Furniture.png" id="2_qblg1"]
-[ext_resource type="Texture2D" uid="uid://sh8isxje8r2v" path="res://assets/world/tiles.png" id="3_xky23"]
-[ext_resource type="Texture2D" uid="uid://chc4y1lhpo7ob" path="res://assets/world/Tools.png" id="4_i5aww"]
-[ext_resource type="Texture2D" uid="uid://bbj83tcsss14s" path="res://assets/world/Pan.png" id="5_yje51"]
-[ext_resource type="Texture2D" uid="uid://d0dped4wv2xiq" path="res://assets/world/Meat.png" id="6_ibf32"]
-[ext_resource type="Texture2D" uid="uid://v3r2qydmoih8" path="res://assets/world/mainlevbuild.png" id="7_r56jl"]
-[ext_resource type="Script" uid="uid://c1ieb0guk32j2" path="res://scripts/objetos/objeto_interativo.gd" id="8_xky23"]
-[ext_resource type="PackedScene" uid="uid://pupmbn2fmc7k" path="res://scenes/personagens/escolhido.tscn" id="8_yqtqu"]
-[ext_resource type="PackedScene" uid="uid://c5sihykxqh5xb" path="res://scenes/menu/caixa-dialogo.tscn" id="9_63qcu"]
-[ext_resource type="PackedScene" uid="uid://cckmocpmkwsuy" path="res://scenes/menu/rolagem-dado.tscn" id="10_8p1a1"]
-[ext_resource type="PackedScene" uid="uid://dqlkhnmctas0" path="res://scenes/npc's/elizabeth.tscn" id="11_fmova"]
-[ext_resource type="PackedScene" uid="uid://dx72kckk1qgbn" path="res://scenes/inimigos/dummy.tscn" id="12_q1eat"]
-[ext_resource type="LabelSettings" uid="uid://ch5kik1mpjmso" path="res://fonts/Titulos.tres" id="14_i5aww"]
+[ext_resource type="Script" uid="uid://dqto5x8723p20" path="res://scripts/world/mapas/mapa_controller.gd" id="1_jnygr"]
+[ext_resource type="Texture2D" uid="uid://dhwhe2vbbk8jf" path="res://assets/world/Furniture.png" id="2_yar2k"]
+[ext_resource type="Texture2D" uid="uid://sh8isxje8r2v" path="res://assets/world/tiles.png" id="3_dyblr"]
+[ext_resource type="Texture2D" uid="uid://chc4y1lhpo7ob" path="res://assets/world/Tools.png" id="4_qslcm"]
+[ext_resource type="Texture2D" uid="uid://bbj83tcsss14s" path="res://assets/world/Pan.png" id="5_ovgo1"]
+[ext_resource type="Texture2D" uid="uid://d0dped4wv2xiq" path="res://assets/world/Meat.png" id="6_b43bl"]
+[ext_resource type="Texture2D" uid="uid://v3r2qydmoih8" path="res://assets/world/mainlevbuild.png" id="7_0i4k4"]
+[ext_resource type="Script" uid="uid://c1ieb0guk32j2" path="res://scripts/world/interacoes/objetos/objeto_interativo.gd" id="8_jnygr"]
+[ext_resource type="PackedScene" uid="uid://pupmbn2fmc7k" path="res://scenes/combatentes/players/escolhido.tscn" id="9_x3s18"]
+[ext_resource type="PackedScene" uid="uid://c5sihykxqh5xb" path="res://scenes/menu/caixa-dialogo.tscn" id="10_dxuqj"]
+[ext_resource type="PackedScene" uid="uid://cckmocpmkwsuy" path="res://scenes/menu/rolagem-dado.tscn" id="11_7xa10"]
+[ext_resource type="PackedScene" uid="uid://dqlkhnmctas0" path="res://scenes/combatentes/npcs/elizabeth.tscn" id="12_w0uiq"]
+[ext_resource type="PackedScene" uid="uid://dx72kckk1qgbn" path="res://scenes/combatentes/enemies/dummy.tscn" id="13_00h6w"]
+[ext_resource type="LabelSettings" uid="uid://ch5kik1mpjmso" path="res://fonts/Titulos.tres" id="14_i2lon"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_om33r"]
-texture = ExtResource("2_qblg1")
+texture = ExtResource("2_yar2k")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -429,7 +429,7 @@ texture = ExtResource("2_qblg1")
 33:36/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qhxem"]
-texture = ExtResource("3_xky23")
+texture = ExtResource("3_dyblr")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -934,7 +934,7 @@ texture = ExtResource("3_xky23")
 7:51/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hpw1d"]
-texture = ExtResource("4_i5aww")
+texture = ExtResource("4_qslcm")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -1105,7 +1105,7 @@ texture = ExtResource("4_i5aww")
 9:16/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mec70"]
-texture = ExtResource("5_yje51")
+texture = ExtResource("5_ovgo1")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -1206,7 +1206,7 @@ texture = ExtResource("5_yje51")
 4:10/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mbqut"]
-texture = ExtResource("6_ibf32")
+texture = ExtResource("6_b43bl")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -1255,7 +1255,7 @@ texture = ExtResource("6_ibf32")
 3:7/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_baouo"]
-texture = ExtResource("7_r56jl")
+texture = ExtResource("7_0i4k4")
 40:0/0 = 0
 41:0/0 = 0
 42:0/0 = 0
@@ -2439,7 +2439,7 @@ size = Vector2(39, 46)
 [node name="Cabana" type="Node2D" unique_id=44442164]
 modulate = Color(2.2241454, 2.2241454, 2.2241454, 1)
 y_sort_enabled = true
-script = ExtResource("1_13qt3")
+script = ExtResource("1_jnygr")
 
 [node name="Chao" type="TileMapLayer" parent="." unique_id=405713238]
 modulate = Color(0.3764706, 0.3764706, 0.3764706, 1)
@@ -2463,7 +2463,7 @@ tile_set = SubResource("TileSet_5wp78")
 
 [node name="Cama" type="Area2D" parent="Decoracao" unique_id=954803759]
 position = Vector2(319, 94)
-script = ExtResource("8_xky23")
+script = ExtResource("8_jnygr")
 dialogo_id = "cama"
 tocar_levantar = true
 
@@ -2473,7 +2473,7 @@ shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="Escada" type="Area2D" parent="Decoracao" unique_id=1602385850 node_paths=PackedStringArray("tela_fim")]
 position = Vector2(228, 402)
-script = ExtResource("8_xky23")
+script = ExtResource("8_jnygr")
 tipo = 1
 dialogo_id = "escada_fim"
 tela_fim = NodePath("../../FimDemo/Preto")
@@ -2482,7 +2482,7 @@ tela_fim = NodePath("../../FimDemo/Preto")
 position = Vector2(9.5, 13)
 shape = SubResource("RectangleShape2D_yf5fn")
 
-[node name="Escolhido" parent="." unique_id=188751351 groups=["player"] instance=ExtResource("8_yqtqu")]
+[node name="Escolhido" parent="." unique_id=188751351 groups=["player"] instance=ExtResource("9_x3s18")]
 modulate = Color(0.3764706, 0.3764706, 0.3764706, 1)
 position = Vector2(130, 107)
 scale = Vector2(0.9, 0.9)
@@ -2496,24 +2496,24 @@ limit_bottom = 463
 
 [node name="CanvasLayer" type="CanvasLayer" parent="Escolhido/Camera2D" unique_id=1080641646]
 
-[node name="CaixaDialogo" parent="Escolhido/Camera2D/CanvasLayer" unique_id=1996844437 instance=ExtResource("9_63qcu")]
+[node name="CaixaDialogo" parent="Escolhido/Camera2D/CanvasLayer" unique_id=1996844437 instance=ExtResource("10_dxuqj")]
 visible = false
 size_flags_horizontal = 3
 iniciar_intro_automaticamente = false
 fechar_para_selecao = false
 
-[node name="Dado" parent="Escolhido/Camera2D/CanvasLayer" unique_id=2129393194 instance=ExtResource("10_8p1a1")]
+[node name="Dado" parent="Escolhido/Camera2D/CanvasLayer" unique_id=2129393194 instance=ExtResource("11_7xa10")]
 visible = false
 position = Vector2(163, 62)
 
-[node name="Elizabeth" parent="." unique_id=1698368650 instance=ExtResource("11_fmova")]
+[node name="Elizabeth" parent="." unique_id=1698368650 instance=ExtResource("12_w0uiq")]
 modulate = Color(0.3764706, 0.3764706, 0.3764706, 1)
 z_index = 1
 z_as_relative = false
 position = Vector2(279, 90)
 caminho_dica_interacao = NodePath("../Escolhido/Camera2D/CanvasLayer/CaixaDialogo")
 
-[node name="Dummy" parent="." unique_id=406659815 instance=ExtResource("12_q1eat")]
+[node name="Dummy" parent="." unique_id=406659815 instance=ExtResource("13_00h6w")]
 modulate = Color(0.3764706, 0.3764706, 0.3764706, 1)
 position = Vector2(316, 175)
 scale = Vector2(0.8, 0.8)
@@ -2556,7 +2556,7 @@ offset_top = -23.0
 grow_horizontal = 0
 grow_vertical = 0
 text = "Continua....."
-label_settings = ExtResource("14_i5aww")
+label_settings = ExtResource("14_i2lon")
 
 [node name="RetornoFuga" type="Marker2D" parent="." unique_id=69591179]
 position = Vector2(207, 186)

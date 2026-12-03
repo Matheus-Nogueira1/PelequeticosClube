@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bc7ekladnrv0v" path="res://scripts/battle/rolagens-dados-d6.gd" id="1_l23i8"]
 [ext_resource type="Texture2D" uid="uid://dy7718ubsy8b6" path="res://assets/menu/six sided die.png" id="2_p7lha"]
-[ext_resource type="Script" uid="uid://clqudknqk5key" path="res://scripts/animações/click-dados-d6.gd" id="3_vyfop"]
+[ext_resource type="Script" uid="uid://clqudknqk5key" path="res://scripts/animations/click-dados-d6.gd" id="3_vyfop"]
 [ext_resource type="LabelSettings" uid="uid://c4uyji3i1damp" path="res://fonts/Descrição.tres" id="4_p7lha"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ij6vw"]
