@@ -110,7 +110,7 @@
 * Assets de decoração | **PENDENTE** ⚠️
 * Tela de inventário | **PENDENTE** ⚠️
 * Tela de Status | **PENDENTE** ⚠️
-* Rework do JP | **PENDENTE** ⚠️
+* Rework do JP | **FINALIZADO** ✅
 * Animações Escolhido | **PENDENTE** ⚠️
   
 ### Observações:
