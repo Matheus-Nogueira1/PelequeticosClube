@@ -108,7 +108,8 @@
 * Sprite de Inimigos | **EM ANDAMENTO** 🔄
 * Sprites Gosma | **PENDENTE** ⚠️
 * Assets de decoração | **PENDENTE** ⚠️
-* Assets de UI | **PENDENTE** ⚠️
+* Tela de inventário | **PENDENTE** ⚠️
+* Tela de Status | **PENDENTE** ⚠️
 * Rework do JP | **PENDENTE** ⚠️
 * Animações Escolhido | **PENDENTE** ⚠️
   
