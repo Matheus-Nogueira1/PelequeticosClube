@@ -94,23 +94,24 @@
 
 * Corrigir bugs e inconsistências das mecânicas de combate | **FINALIZADO** ✅
 * Finalizar integração dos dados, animações e resultados do combate | **EM ANDAMENTO** 🔄
-* Finalizar design da tela de combate | **EM ANDAMENTO** 🔄
+* Finalizar design da tela de combate | **FINALIZADO** ✅
 * Finalizar decoração e interações do mapa principal (Bastilha) | **PENDENTE** ⚠️
 * Revisar diálogos, NPCs e interações dos mapas | **FINALIZADO** ✅
 * Organizar scripts, cenas e documentação do projeto | **EM ANDAMENTO** 🔄
-* Testar o jogo completo e corrigir problemas encontrados | **PENDENTE** ⚠️
-* Preparar versão estável para a apresentação de novembro | **PENDENTE** ⚠️
+* Testar o jogo completo e corrigir problemas encontrados | **FINALIZADO** ✅
+* Preparar versão estável para a apresentação de novembro | **FINALIZADO** ✅
 * Melhorar UI | **EM ANDAMENTO** 🔄
 * Preparar Sound Effects | **PENDENTE** ⚠️
-* Preparar Soundtrack | **PENDENTE** ⚠️
+* Preparar Soundtrack | **FINALIZADO** ✅
 --------------------------------------------------
 * Sprite de NPC's | **EM ANDAMENTO** 🔄
 * Sprite de Inimigos | **EM ANDAMENTO** 🔄
-* Sprites Gosma |
+* Sprites Gosma | **PENDENTE** ⚠️
 * Assets de decoração | **PENDENTE** ⚠️
-* Assets de UI | **PENDENTE** ⚠️
-* Rework do JP | **PENDENTE** ⚠️
-* Animações Escolhido
+* Tela de inventário | **PENDENTE** ⚠️
+* Tela de Status | **PENDENTE** ⚠️
+* Rework do JP | **FINALIZADO** ✅
+* Animações Escolhido | **PENDENTE** ⚠️
   
 ### Observações:
 * Priorizar bugs e problemas que impedem o funcionamento correto do jogo.
