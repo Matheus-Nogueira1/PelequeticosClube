@@ -307,6 +307,7 @@ enabled = false
 
 [node name="Escolhido" parent="." unique_id=188751351 groups=["player"] instance=ExtResource("8_0upsq")]
 z_as_relative = false
+position = Vector2(57, 64)
 scale = Vector2(0.7, 0.7)
 
 [node name="DialogoLayer" type="CanvasLayer" parent="." unique_id=711955587]

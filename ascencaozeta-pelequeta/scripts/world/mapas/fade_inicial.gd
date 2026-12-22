@@ -4,7 +4,6 @@ extends ColorRect
 @export var duracao: float = 1.2
 
 func _ready() -> void:
-	AudioManager.tocar_musica(&"ciclo")
 
 	visible = true
 	modulate.a = 1.0

@@ -244,9 +244,9 @@ func _mostrar_fala_atual() -> void:
 		# Espera o jogador ler a fala antes de trocar pelas opções.
 		opcoes_pendentes = opcoes
 		aguardando_opcoes = true
-		dica_label.text = "E/Enter: continuar"
+		dica_label.text = "Enter: continuar"
 	else:
-		dica_label.text = "E/Enter: avançar | Esc: fechar"
+		dica_label.text = "Enter: avançar | Esc: fechar"
 
 # Nome exibido do personagem escolhido (usado pelo token {jogador}).
 func _nome_do_jogador() -> String:
@@ -335,7 +335,7 @@ func _exibir_opcoes(opcoes: Array) -> void:
 
 	_atualizar_selecao_opcao()
 
-	dica_label.text = "↑/↓: escolher | E/Enter: confirmar"
+	dica_label.text = "↑/↓: escolher | Enter: confirmar"
 
 
 func _atualizar_selecao_opcao() -> void:
@@ -347,10 +347,8 @@ func _atualizar_selecao_opcao() -> void:
 		var opcao: Dictionary = opcoes_atuais[i]
 		var texto: String = String(opcao.get("text", "Continuar"))
 
-		if i == indice_opcao_selecionada:
-			botao.text = "▶ " + texto
-		else:
-			botao.text = texto
+
+		botao.text = texto
 		_marcar_botao(i, i == indice_opcao_selecionada)
 	var selecionada: Dictionary = opcoes_atuais[indice_opcao_selecionada]
 	var conhecimento: String = String(selecionada.get("knowledge", ""))
@@ -364,9 +362,9 @@ func _atualizar_selecao_opcao() -> void:
 		if not disponivel:
 			dica_label.text = "Requer especialização em " + conhecimento + "."
 		else:
-			dica_label.text = "↑/↓: escolher | E/Enter: testar " + conhecimento
+			dica_label.text = "↑/↓: escolher | Enter: testar " + conhecimento
 	else:
-		dica_label.text = "↑/↓: escolher | E/Enter: confirmar"
+		dica_label.text = "↑/↓: escolher | Enter: confirmar"
 
 
 func _mover_selecao(direcao: int) -> void:
@@ -633,14 +631,17 @@ func _executar_teste_conhecimento(conhecimento: String) -> Dictionary:
 
 	return resultado
 
-func mostrar_dica_interacao() -> void:
+func mostrar_dica_interacao(objeto: bool = false) -> void:
 	if ativo:
 		return
 
 	visible = true
 	painel_dialogo.hide()
 
-	dica_label.text = "E ou ENTER — Conversar"
+	if objeto:
+		dica_label.text = "ENTER — Interagir"
+	else:
+		dica_label.text = "ENTER — Conversar"
 	dica_label.show()
 
 

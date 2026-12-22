@@ -1374,16 +1374,25 @@ func _processar_ataque(
 	# ============================================================
 	# LOG DAS REGIÕES
 	# ============================================================
-	var linhas_falha: Array[String] = []
+	var linhas_regioes: Array[String] = []
 	for res_regiao in resultado_combate["resultados_por_regiao"]:
-		log_panel.registrar_evento(
+		linhas_regioes.append(
 			"Região: %s → D6: %d (%s)" % [
 				res_regiao["regiao"],
 				res_regiao["dado"],
 				res_regiao["categoria"]
-			],
-			"ataque",
+			]
 		)
+	log_panel.registrar_evento("\n".join(linhas_regioes), "ataque")
+	var tem_falha: bool = (
+		resultado_combate["falhas_regulares"] > 0
+		or resultado_combate["falhas_criticas"] > 0
+	)
+	await _apresentar_pendentes(not tem_falha)
+
+	# Aplica e apresenta o estresse só depois de mostrar todas as rolagens.
+	var linhas_falha: Array[String] = []
+	for res_regiao in resultado_combate["resultados_por_regiao"]:
 		if res_regiao["categoria"] in ["Falha Regular", "Falha Crítica"]:
 			var estresse_gerado := 1
 			if res_regiao["categoria"] == "Falha Crítica":
@@ -1417,7 +1426,7 @@ func _processar_ataque(
 	# Consequências das falhas do atacante, numa única mensagem.
 	if not linhas_falha.is_empty():
 		log_panel.registrar_evento("\n".join(linhas_falha), "aviso")
-	await _apresentar_pendentes()
+		await _apresentar_pendentes()
 	# ============================================================
 	# APÓS TODAS AS FALHAS
 	# VERIFICA SE O ATACANTE AINDA CONSEGUE CONTINUAR
@@ -1757,7 +1766,7 @@ func _aguardar_leitura() -> void:
 	await _apresentar_pendentes()
 
 # Apresenta a fila uma mensagem por vez. Sem pendências, não espera.
-func _apresentar_pendentes() -> void:
+func _apresentar_pendentes(permitir_conversa: bool = true) -> void:
 	var mensagens: Array[Dictionary] = log_panel.retirar_pendentes()
 	if mensagens.is_empty():
 		return
@@ -1772,7 +1781,8 @@ func _apresentar_pendentes() -> void:
 		await leitura_confirmada
 	_definir_dica_leitura(false)
 	log_panel.limpar_apresentacao()
-	await _aguardar_interacao_comunicacao()
+	if permitir_conversa:
+		await _aguardar_interacao_comunicacao()
 
 func _confirmar_leitura() -> void:
 	if not aguardando_leitura:

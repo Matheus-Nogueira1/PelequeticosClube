@@ -47,7 +47,7 @@ func _ao_entrar(body: Node2D) -> void:
 	var caixa := _caixa()
 
 	if caixa != null and not _ocupado:
-		caixa.mostrar_dica_interacao()
+		caixa.mostrar_dica_interacao(true)
 
 
 func _ao_sair(body: Node2D) -> void:
@@ -89,7 +89,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	_ocupado = false
 
 	if _jogador != null:
-		caixa.mostrar_dica_interacao()
+		caixa.mostrar_dica_interacao(true)
 
 
 func _mostrar_dialogo(caixa: Node) -> void:

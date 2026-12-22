@@ -94,7 +94,7 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mgf8l"]
-radius = 17.029387
+radius = 11.0
 
 [node name="Npc" type="CharacterBody2D" unique_id=188751351]
 y_sort_enabled = true
@@ -120,5 +120,5 @@ shape = SubResource("CircleShape2D_mgf8l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=86051922]
 y_sort_enabled = true
-scale = Vector2(2, 2)
+scale = Vector2(3, 3)
 shape = SubResource("CircleShape2D_mgf8l")

@@ -318,7 +318,7 @@ animations = [{
 radius = 12.857494
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_qunvf"]
-radius = 6.0369244
+radius = 4.2952275
 
 [node name="Dummy" type="CharacterBody2D" unique_id=188751351]
 y_sort_enabled = true
@@ -360,5 +360,5 @@ shape = SubResource("CircleShape2D_mgf8l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1144769281]
 y_sort_enabled = true
-scale = Vector2(5, 5)
+scale = Vector2(4, 4)
 shape = SubResource("CircleShape2D_qunvf")

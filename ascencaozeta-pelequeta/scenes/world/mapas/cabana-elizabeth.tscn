@@ -2510,7 +2510,7 @@ position = Vector2(163, 62)
 modulate = Color(0.3764706, 0.3764706, 0.3764706, 1)
 z_index = 1
 z_as_relative = false
-position = Vector2(279, 90)
+position = Vector2(269, 85)
 caminho_dica_interacao = NodePath("../Escolhido/Camera2D/CanvasLayer/CaixaDialogo")
 
 [node name="Dummy" parent="." unique_id=406659815 instance=ExtResource("13_00h6w")]
